@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/linux-audit/audit-userspace/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "audit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "audit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "23efce5b22b995c83453dabb4562b5e93d9e39bb2ae308404f96941127926742"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d77303e2babbc726b34837832451aabf2adfa88860bd171e6bbeef6e95aadbc7"
+        }
+      ],
+      "purl": "pkg:rpm/audit@4.0.5-1",
+      "type": "library",
+      "version": "4.0.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "76159def49df28f50353976bed52801af6039a15bd691e3bb216cb2dcaa78d86"
+        }
+      ],
+      "name": "audit-4.0.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.0.5.tar.gz#audit-4.0.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "audit-4.0.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+        }
+      ],
+      "name": "lgpl-2.1.txt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnu.org/licenses/lgpl-2.1.txt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lgpl-2.1.txt"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/linux-audit/audit-userspace/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "audit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "audit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "23efce5b22b995c83453dabb4562b5e93d9e39bb2ae308404f96941127926742"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d77303e2babbc726b34837832451aabf2adfa88860bd171e6bbeef6e95aadbc7"
+        }
+      ],
+      "purl": "pkg:rpm/audit@4.0.5-1",
+      "type": "library",
+      "version": "4.0.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

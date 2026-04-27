@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:linux-audit:audit-userspace:*:*:*:*:*:*:*:*",
+      "reason": "github linux-audit/audit-userspace"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:audit:audit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Obsoletes": [
+      "audit-libs-python3 < 4.0.5-1",
+      "python2-audit < 4.0.5-1"
+    ],
+    "Provides": [
+      "audit-libs-python3 = 4.0.5-1",
+      "audit-libs-python3(x86-64) = 4.0.5-1"
+    ],
+    "Requires": [
+      "audit(x86-64) = 4.0.5-1",
+      "audit-libs(x86-64) = 4.0.5-1",
+      "audit-rules(x86-64) = 4.0.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/audit@4.0.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d77303e2babbc726b34837832451aabf2adfa88860bd171e6bbeef6e95aadbc7",
+  "metadata_format": 2,
+  "package_dir": "audit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/audit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "audit-4.0.5.tar.gz",
+        "gost12": "2d88a0803d0a4dad43c9e4d95da08b80ddaff175eedc86ccbe9b3eaa55db9f4f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "audit-4.0.5.tar.gz",
+        "remote_url": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.0.5.tar.gz#audit-4.0.5.tar.gz",
+        "sha256": "76159def49df28f50353976bed52801af6039a15bd691e3bb216cb2dcaa78d86",
+        "size": 622404,
+        "token": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.0.5.tar.gz#audit-4.0.5.tar.gz",
+        "wanted": "audit-4.0.5.tar.gz"
+      },
+      {
+        "dst_name": "lgpl-2.1.txt",
+        "gost12": "511cf5235bed64376a83a076d020a97a5af2b23aece1e745650e93bede51f461",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "lgpl-2.1.txt",
+        "remote_url": "https://www.gnu.org/licenses/lgpl-2.1.txt",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "size": 26419,
+        "token": "https://www.gnu.org/licenses/lgpl-2.1.txt",
+        "wanted": "lgpl-2.1.txt"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.0.5-1",
+    "gost12": "d3d5fbba02786c6401e0a3dfe16e104f4a33dc1afd925f88334808c42a89a953",
+    "license": "GPL-2.0-or-later AND LGPL-2.0-or-later",
+    "name_tag": "audit",
+    "preprocessed_sha256": "dbde751f5db1b342e76d6933891bf3ab6a73ad9c4ed565dafa6c1415d281a6b9",
+    "release": "1",
+    "sha256": "23efce5b22b995c83453dabb4562b5e93d9e39bb2ae308404f96941127926742",
+    "summary": "User space tools for kernel auditing",
+    "url": "https://github.com/linux-audit/audit-userspace/",
+    "version": "4.0.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "linux-audit/audit-userspace"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.gnu.org"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "audit-4.0.5.tar.gz",
+      "gost12": "2d88a0803d0a4dad43c9e4d95da08b80ddaff175eedc86ccbe9b3eaa55db9f4f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "audit-4.0.5.tar.gz",
+      "remote_url": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.0.5.tar.gz#audit-4.0.5.tar.gz",
+      "sha256": "76159def49df28f50353976bed52801af6039a15bd691e3bb216cb2dcaa78d86",
+      "size": 622404,
+      "token": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.0.5.tar.gz#audit-4.0.5.tar.gz",
+      "wanted": "audit-4.0.5.tar.gz"
+    },
+    {
+      "dst_name": "lgpl-2.1.txt",
+      "gost12": "511cf5235bed64376a83a076d020a97a5af2b23aece1e745650e93bede51f461",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "lgpl-2.1.txt",
+      "remote_url": "https://www.gnu.org/licenses/lgpl-2.1.txt",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "size": 26419,
+      "token": "https://www.gnu.org/licenses/lgpl-2.1.txt",
+      "wanted": "lgpl-2.1.txt"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "audit",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.0.5-1",
+    "name": "audit",
+    "release": "1",
+    "version": "4.0.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "audit.spec",
+    "gost12": "d3d5fbba02786c6401e0a3dfe16e104f4a33dc1afd925f88334808c42a89a953",
+    "preprocessed_sha256": "dbde751f5db1b342e76d6933891bf3ab6a73ad9c4ed565dafa6c1415d281a6b9",
+    "sha256": "23efce5b22b995c83453dabb4562b5e93d9e39bb2ae308404f96941127926742"
+  }
+}
